@@ -10,5 +10,9 @@ Dump of all the links and references for learning pytorch
 [DL with NLP - pytorch](https://pytorch.org/tutorials/beginner/deep_learning_nlp_tutorial.html)
 
 
+### Others
+[neural network design](http://hagan.okstate.edu/NNDesign.pdf#page=469)
+
+[how to decide the number of hidden states in LSTM/RNN](https://ai.stackexchange.com/questions/3156/how-to-select-number-of-hidden-layers-and-number-of-memory-cells-in-lstm)
 
 
