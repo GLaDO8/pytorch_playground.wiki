@@ -9,5 +9,5 @@ Dump of all the links and references for learning pytorch
 
 ### Others
 [neural network design](http://hagan.okstate.edu/NNDesign.pdf#page=469)  
-[how to decide the number of hidden states in LSTM/RNN](https://ai.stackexchange.com/questions/3156/how-to-select-number-of-hidden-layers-and-number-of-memory-cells-in-lstm)
-
+[how to decide the number of hidden states in LSTM/RNN](https://ai.stackexchange.com/questions/3156/how-to-select-number-of-hidden-layers-and-number-of-memory-cells-in-lstm)  
+[understanding torch.nn.LSTM parameters](https://stackoverflow.com/questions/48302810/whats-the-difference-between-hidden-and-output-in-pytorch-lstm)
